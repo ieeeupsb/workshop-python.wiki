@@ -47,6 +47,7 @@ print(unicorn.imag)  # 2.0
 Strings are amongst the most popular types in Python. We can create them simply by enclosing characters in quotes. Python treats single quotes the same as double quotes. Creating strings is as simple as assigning a value to a variable.
 
 [Good reference](https://www.tutorialspoint.com/python/python_strings.htm)
+
 [Top](#)
 ```python
 
