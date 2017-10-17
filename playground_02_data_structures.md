@@ -2,6 +2,7 @@
  * [lists](#lists)
  * [tuples](#tuples)
  * [sets](#sets)
+ * [dicts](#dicts)
 
 
 ## Lists
@@ -162,7 +163,7 @@ print(uniqueChars ^ otherUniqueChars)
 
 ```
 
-#Dicts
+# Dicts
 A dictionary is an associative array (also known as hashes). Any key of the dictionary is associated (or mapped) to a value. The values of a dictionary can be any Python data type. So dictionaries are **unordered **key-value-pairs.
 
 
