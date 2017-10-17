@@ -1,18 +1,22 @@
 Brought to you by:
 
-<table rules=none>
+<table style="width:200">
   <tr>
     <td>
-      <img src="https://avatars1.githubusercontent.com/u/9729792?s=460&v=4" width="50">
+<p align="center">
+  <br>
+  <img src="https://avatars1.githubusercontent.com/u/9729792?s=460&v=4" width="80" align="center">
+  <br><br>
+  <a href="https://github.com/areadrill">João Bernardo Mota</a><br />
+</p>
     </td>
     <td>
-      <a href="https://github.com/areadrill">João Bernardo Mota</a><br />
-    </td>
-    <td>
-      <img src="https://avatars1.githubusercontent.com/u/19508417?s=460&v=4" width="50">
-    </td>
-    <td>
-      <a href="https://github.com/msramalho">Miguel Sozinho Ramalho</a><br />
+<p align="center">
+  <br>
+  <img src="https://avatars1.githubusercontent.com/u/19508417?s=460&v=4" width="80" align="center">
+  <br><br>
+  <a href="https://github.com/msramalho" align="right">Miguel Sozinho Ramalho</a><br />
+</p>
     </td>
   </tr>
 </table>
