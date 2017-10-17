@@ -1,7 +1,8 @@
-# Welcome to the workshop-python wiki!
+# Welcome to the IEEE UP SB Python3 Workshop wiki!
 
 <p align="center">
    <img src="https://www.python.org/static/community_logos/python-logo-generic.svg" alt="Python logo" width="auto" height="100px"/>
+   <img src="http://up.ieee-pt.org/assets/images/ieee.png" alt="IEEE UP SB logo" width="auto" height="110px"/>
 </p>
 
 # Playgrounds
