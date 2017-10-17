@@ -20,7 +20,6 @@ Example for 3:
 [2 2 4]
 ```
 
-
  ### 4. Follow the robots 🔍
 
 A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps.
@@ -86,3 +85,16 @@ This exercise should be used to fill time if you finish early (and for some reas
 Write a text-based RPG game. This game can be as complex as you want it to. For inspiration please refer to [rpg.py](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/rpg.py) (you can actually play the game as well).
 
 For a more complex example, refer to [The Hitchhiker's Guide to the Galaxy Game](http://www.bbc.co.uk/programmes/articles/1g84m0sXpnNCv84GpN2PLZG/the-hitchhikers-guide-to-the-galaxy-game-30th-anniversary-edition)
+
+# Solutions
+Only when you feel helpless and like python is about to bring you to madness.
+
+These are our solutions, there are many ways of achieving success in the exercises. That said:
+
+ 1. [Solution to Initiation ](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/solved1.py)
+ 1. [Solution to The D](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/solved2.py)
+ 1. [Solution to Matrices Begin](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/solved3.py)
+ 1. [Solution to Follow the robots](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/solved4.py)
+ 1. [Solution to Literary Monster](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/solved5.py)
+ 1. [Solution to Do it with Class](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/solved6.py)
+ 1. [Example Solution to Do it with Class](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/rpg.py) not done by us
