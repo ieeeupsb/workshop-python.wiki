@@ -19,13 +19,13 @@ See [this section](https://github.com/ieeeupsb/workshop-python/wiki/exercises) t
 # Useful links
  * [Python3 Documentation](https://docs.python.org/3/)
 
-# Instalation
+# Setup
  * [Download Python](https://www.python.org/downloads/)
-### Windows
+#### Windows
  * [Detailed instructions for installation on Windows 10](http://www.anthonydebarros.com/2015/08/16/setting-up-python-in-windows-10/)
  * [Add Python to PATH](https://superuser.com/a/143121)
-### Linux
+#### Linux
  * [Install Python3 on Linux](http://docs.python-guide.org/en/latest/starting/install3/linux/)
 
-### Mac
+#### Mac
  * [Install Python3 on MacOS](http://docs.python-guide.org/en/latest/starting/install3/osx/)
