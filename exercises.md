@@ -21,7 +21,7 @@ Example for 3:
 ```
 
 
- ### 4. Follow the robots!🔍
+ ### 4. Follow the robots 🔍
 
 A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps.
 The trace of robot movement is shown as the following:
@@ -80,7 +80,7 @@ Write the class `Square`, which extends `Rectangle`.
 All these classes have a method that returns their `area`. For this to be possible, the classes' constructors must accept the necessary info (radius for Circle, side for square, ...)
 
 
-### 7. Open exercise: 
+### 7. Open exercise :warning:
 
 This exercise should be used to fill time if you finish early (and for some reason don't want to leave yet (not that I want you to leave, please stay as long as you like :P)).
 Write a text-based RPG game. This game can be as complex as you want it to. For inspiration please refer to [rpg.py](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/rpg.py) (you can actually play the game as well).
