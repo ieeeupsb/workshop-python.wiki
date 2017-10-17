@@ -1,9 +1,9 @@
 # Playground 05 - Input/Output
 
- * [String formatting](#stringformatting)
- * [Console IO](#consoleio)
- * [File IO](#fileio)
- * [Error Handling](#errorhandling)
+ * [String formatting](#string-formatting)
+ * [Console IO](#console-io)
+ * [File IO](#file-io)
+ * [Error Handling](#error-handling)
 
 ## String formatting
 
