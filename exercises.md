@@ -1,38 +1,75 @@
 # Exercises
 
- ### 1. Initiation
+ ### 1. Initiation 🌱
 
 Write a program which will find all such numbers which are divisible by 7 but are not a multiple of 5, between 2000 and 3200 (both included).
 
- ### 2. Find The D (for dictionary)
+ ### 2. Find The D (for dictionary) :trollface:
 
 Write a function that returns a dictionary (i, i*i) between 1 and n.
 
- 3. The Matrices Begin
+ ### 3. The Matrices Begin 🔢
 
-Write a function which takes 2 digits, X,Y as input and generates a 2-dimensional array. The element value in the i-th row and j-th column of the array should be i*j.
+Write a function which takes 2 digits, X,Y as input and generates a 2-dimensional array. 
 
- 4. A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps.
+The element value in the `i-th` row and `j-th` column of the array should be `i*j`.
+Example for 3:
+```
+[0 1 2]
+[1 1 2]
+[2 2 4]
+```
+
+
+ ### 4. Follow the robots!🔍
+
+A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps.
 The trace of robot movement is shown as the following:
+```
 UP 5
 DOWN 3
 LEFT 3
 RIGHT 2
+```
 
-The numbers after the direction are steps. Write a program read directions from a text file and compute the distance from current position after a sequence of movement and original point.
+The numbers after the direction are steps. Write a program to read directions from a text file and compute the distance from current position after a sequence of movement and original point.
 If the distance is a float, then just print the nearest integer.
 
 Example:
 If the following tuples are given as input to the program:
+```
 UP 5
 DOWN 3
 LEFT 3
 RIGHT 2
-Then, the output of the program should be:
-2
+```
+Then, the output of the program should be: **`2`**
 
- 5. Write a program that, given a text file, prints the total number of words and the number of occurences and percentage of each word in the file.
-(Try it out with lusidas.txt)
+ 5. Literary Monster :books:
+
+Write a program that, given a text file, prints the total number of words and the number of occurrences and percentage of each word in the file.
+(Try it out with [lusidas.txt](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/lusiadas.txt))
+The file with the contents:
+```
+The quick brown fox jumped over the lazy dog?!. The
+quick jumped brown sheep lol xd
+```
+Should ouput:
+```
+16
+The: 2 occurences - 0.125%
+quick: 2 occurences - 0.125%
+brown: 2 occurences - 0.125%
+fox: 1 occurences - 0.0625%
+jumped: 2 occurences - 0.125%
+over: 1 occurences - 0.0625%
+the: 1 occurences - 0.0625%
+lazy: 1 occurences - 0.0625%
+dog: 1 occurences - 0.0625%
+sheep: 1 occurences - 0.0625%
+lol: 1 occurences - 0.0625%
+xd: 1 occurences - 0.0625%
+```
 
  6. Write a class named Shape.
 Write the classes Circle and Rectangle, which extend Shape.
