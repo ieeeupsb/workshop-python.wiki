@@ -7,7 +7,7 @@ Brought to you by:
   <br>
   <img src="https://avatars1.githubusercontent.com/u/9729792?s=460&v=4" width="90" align="center">
   <br><br>
-  <a href="https://github.com/areadrill">João Bernardo Mota</a><br />
+   :octocat:<a href="https://github.com/areadrill">João Bernardo Mota</a><br />
 </p>
     </td>
     <td>
@@ -15,7 +15,7 @@ Brought to you by:
   <br>
   <img src="https://avatars1.githubusercontent.com/u/19508417?s=460&v=4" width="90" align="center">
   <br><br>
-  <a href="https://github.com/msramalho" align="right">Miguel Sozinho Ramalho</a><br />
+   :octocat:<a href="https://github.com/msramalho" align="right">Miguel Sozinho Ramalho</a><br />
 </p>
     </td>
   </tr>
