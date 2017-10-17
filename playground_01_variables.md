@@ -3,26 +3,34 @@
 ## Numbers
 
 ```python
-
+# assigning 3 to an integer variable
 anInt = 3
 alsoAnInt = int(3.0)
 yetAnotherInt = int("3")
 
+# assigning 3 to a float variable
 aFloat = 3.0
 alsoAFloat = float(3)
 
+# assigning 3 to a (int) and 4.1 to b (float)
 a, b = 3, 4.1
 
-#print(a/b) # division operator always returns floats
-#print(a//b) #floor division
+# division operator always returns floats (unlike C or C++)
+print(a/b)# 0.7317073170731708
 
+#floor division
+print(a//b)# 0.0
 
-#print(b**a) # 4.1 to the 3rd power
+# 4.1 to the 3rd power
+print(b**a)# 68.9209999
 
-unicorn = 1 + 2j #python has in-built complex numbers :D
+#python has in-built complex numbers :D
+unicorn = 1 + 2j
 
-#print(unicorn.real)
-#print(unicorn.imag)
+#print real part of complex number
+print(unicorn.real) # 1.0
+#print imaginary part of complex number
+print(unicorn.imag) # 2.0
 
 #most built-in operators support complex numbers
 ```
