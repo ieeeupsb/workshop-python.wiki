@@ -7,7 +7,7 @@
 
 ## String formatting
 
-[Good reference]()
+[Good reference](https://pyformat.info/)
 
 [Top](#)
 ```python
