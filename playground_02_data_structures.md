@@ -1,10 +1,15 @@
 # Playground 02 - Data Structure Variables
  * [lists](#lists)
  * [tuples](#tuples)
+ * [sets](#sets)
 
 
 ## Lists
-Mutable container, should be used for homogeneous elements
+A list is a data structure in Python that is a mutable, or changeable, ordered sequence of elements. Each element or value that is inside of a list is called an item. Should be used for homogeneous elements.
+
+<p align="center">
+   <img src="http://www.nltk.org/images/string-slicing.png" alt="list indexing" width="auto" height="200px"/>
+</p>
 
 [Top](#)
 
@@ -94,7 +99,7 @@ differentPairs = [[x, y] for x in [2, 3, 4] for y in [1, 2, 3] if x != y]
 ```
 
 ## Tuples
-Immutable container, used for structure - heterogeneous data
+A tuple is a sequence of immutable Python objects. Tuples are sequences, just like lists. The differences between tuples and lists are, the tuples cannot be changed unlike lists and tuples use parentheses, whereas lists use square brackets. Should be used for structure and heterogeneous data.
 
 [Top](#)
 
@@ -124,4 +129,33 @@ t = 1, 2, "something", "number 9", [0, 1, 2, 3]
 coordinates = 0, 1, -3
 # tuple unpacking - the number of variables must be the same on both sides
 x, y, z = coordinates
+```
+
+# Sets
+The data type "set", which is a collection type, has been part of Python since version 2.4. A set contains an **unordered** collection of unique and immutable objects. The set data type is, as the name implies, a Python implementation of the sets as they are known from mathematics.
+
+<p align="center">
+   <img src="https://www.python-course.eu/images/sets_with_notations.png" alt="Mathematical set example" width="auto" height="200px"/>
+</p>
+
+[Top](#)
+
+```python
+
+coolSet = {1, 2, 3, 4, 1, 2, 3, 4, 4, 4, 4}
+anotherSet = set([1, 2, 3, 4, 1, 2, 3, 4])
+yetAnotherSet = {x**3 for x in range(3, 70, 4)}
+
+uniqueChars = set("supercalifragilisticexpialidocious")
+otherUniqueChars = set("bibbidi bobbidi boo")
+
+#set difference
+print(uniqueChars - otherUniqueChars)
+#set intersection
+print(uniqueChars & otherUniqueChars)
+#set union
+print(uniqueChars | otherUniqueChars)
+#set symetric difference
+print(uniqueChars ^ otherUniqueChars)
+
 ```
