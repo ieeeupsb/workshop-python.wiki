@@ -36,4 +36,4 @@
 </p>
 
 ---
-<a href="http://up.ieee-pt.org/"><img src="http://up.ieee-pt.org/assets/images/ieee.png" alt="IEEE UP SB logo" width="auto" height="110px"/></a>
+<a href="http://up.ieee-pt.org/"><img src="http://up.ieee-pt.org/assets/images/ieee.png" alt="IEEE UP SB logo" width="auto" height="70px"/></a>
