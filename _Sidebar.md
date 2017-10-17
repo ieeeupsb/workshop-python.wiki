@@ -11,17 +11,19 @@
  1. [IO](https://github.com/ieeeupsb/workshop-python/wiki/playground_05_io)
  1. [Classes](https://github.com/ieeeupsb/workshop-python/wiki/playground_06_classes)
 
+# Exercises
+ 1. E
 # Brought to you by:
 
 <p align="center">
   <br>
-  <img src="https://avatars1.githubusercontent.com/u/9729792?s=460&v=4" width="90" align="center">
+  <img src="https://avatars1.githubusercontent.com/u/9729792?s=460&v=4" width="70" align="center">
   <br><br>
    :octocat:<a href="https://github.com/areadrill">João Bernardo Mota</a><br />
 </p>
 <p align="center">
   <br>
-  <img src="https://avatars1.githubusercontent.com/u/19508417?s=460&v=4" width="90" align="center">
+  <img src="https://avatars1.githubusercontent.com/u/19508417?s=460&v=4" width="70" align="center">
   <br><br>
    :octocat:<a href="https://github.com/msramalho" align="right">Miguel Sozinho Ramalho</a><br />
 </p>
