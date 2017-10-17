@@ -35,6 +35,9 @@
   <br><br>
    :octocat:<a href="https://github.com/msramalho" align="right">Miguel Sozinho Ramalho</a><br />
 </p>
+
 ### If you like our work give us your :star:
+
 ---
+
 <a href="http://up.ieee-pt.org/"><img src="http://up.ieee-pt.org/assets/images/ieee.png" alt="IEEE UP SB logo" width="auto" height="40px"/></a>
