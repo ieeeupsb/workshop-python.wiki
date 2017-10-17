@@ -1,4 +1,7 @@
 # Playground 02 - Data Structure Variables
+ * [lists](#lists)
+ * [tuples](#tuples)
+
 
 ## Lists
 Mutable container, should be used for homogeneous elements
