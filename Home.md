@@ -18,6 +18,7 @@ This is where you'll find **examples** to learn faster and to solve the exercise
 See [this section](https://github.com/ieeeupsb/workshop-python/wiki/exercises) to find the exercises we have created for you to learn good and strong 💪 python!
 
 # Useful links
+ * [Live examples](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/liveExamples.py) performed during the workshop will be uploaded here
  * [Python3 Documentation](https://docs.python.org/3/)
 
 # Setup
