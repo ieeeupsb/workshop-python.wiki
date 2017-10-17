@@ -84,8 +84,6 @@ else:
 
 ```
 
-[Top](#)
-
 ## While
 A `while` loop statement in Python programming language repeatedly executes a target statement as long as a given condition is true.
 
