@@ -1,8 +1,8 @@
 
-# Workshop Essentials
+# Intro
  * [Home](https://github.com/ieeeupsb/workshop-python/wiki)
  * [Repository](https://github.com/ieeeupsb/workshop-python)
- * [Presentation]([pdf](https://github.com/ieeeupsb/workshop-python/raw/master/introPython3.pptx))
+ * [Presentation](https://github.com/ieeeupsb/workshop-python/raw/master/introPython3.pptx)
 
 # Playgrounds
  1. [Primitive Variables](https://github.com/ieeeupsb/workshop-python/wiki/playground_01_variables)
