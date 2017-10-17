@@ -1,7 +1,7 @@
 
 # Home
-[Repository](https://github.com/ieeeupsb/workshop-python)
-[Wiki](https://github.com/ieeeupsb/workshop-python/wiki)
+ * [Repository](https://github.com/ieeeupsb/workshop-python)
+ * [Wiki](https://github.com/ieeeupsb/workshop-python/wiki)
 
 # Playgrounds
  1. [Primitive Variables](https://github.com/ieeeupsb/workshop-python/wiki/playground_01_variables)
