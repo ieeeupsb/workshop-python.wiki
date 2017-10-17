@@ -45,7 +45,7 @@ RIGHT 2
 ```
 Then, the output of the program should be: **`2`**
 
- 5. Literary Monster :books:
+### 5. Literary Monster :books:
 
 Write a program that, given a text file, prints the total number of words and the number of occurrences and percentage of each word in the file.
 (Try it out with [lusidas.txt](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/lusiadas.txt))
@@ -71,13 +71,18 @@ lol: 1 occurences - 0.0625%
 xd: 1 occurences - 0.0625%
 ```
 
- 6. Write a class named Shape.
-Write the classes Circle and Rectangle, which extend Shape.
-Write the class Square, which extends Rectangle.
+### 6. Do it with Class :tophat:
 
-All these classes have a method that returns their area. For this to be possible, the classes' constructors must accept the necessary info (radius for circle, length for square, ...)
+Write a class named `Shape`.
+Write the classes `Circle` and `Rectangle`, which extend `Shape`.
+Write the class `Square`, which extends `Rectangle`.
+
+All these classes have a method that returns their `area`. For this to be possible, the classes' constructors must accept the necessary info (radius for Circle, side for square, ...)
 
 
- 7. Open exercise: This exercise should be used to occupy time if you finish early (and for some reason don't want to leave yet (not that I want you to leave, please stay as long as you like :P)).
-Write a text-based RPG game. This game can be as complex as you want it to. For inspiration please refer to rpg.py (you can actually play the game as well).
-For a more complex example, refer to http://www.bbc.co.uk/programmes/articles/1g84m0sXpnNCv84GpN2PLZG/the-hitchhikers-guide-to-the-galaxy-game-30th-anniversary-edition
+### 7. Open exercise: 
+
+This exercise should be used to fill time if you finish early (and for some reason don't want to leave yet (not that I want you to leave, please stay as long as you like :P)).
+Write a text-based RPG game. This game can be as complex as you want it to. For inspiration please refer to [rpg.py](https://github.com/ieeeupsb/workshop-python/blob/master/PythonWorkshop/exercises/solutions/rpg.py) (you can actually play the game as well).
+
+For a more complex example, refer to [The Hitchhiker's Guide to the Galaxy Game](http://www.bbc.co.uk/programmes/articles/1g84m0sXpnNCv84GpN2PLZG/the-hitchhikers-guide-to-the-galaxy-game-30th-anniversary-edition)
