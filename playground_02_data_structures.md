@@ -1,6 +1,8 @@
 # Playground 02 - Data Structure Variables
 
 ## Lists
+Mutable container, should be used for homogeneous elements
+
 ```python
 
 aList = [0, 3.0, "totally a number", 1 + 2j, [1, 2]]
@@ -84,4 +86,35 @@ print(theList)  # []
 squares = [x**2 for x in range(50)]
 
 differentPairs = [[x, y] for x in [2, 3, 4] for y in [1, 2, 3] if x != y]
+```
+
+## Tuple
+Immutable container, used for structure - heterogeneous data
+
+[Lists VS Tuple](https://stackoverflow.com/questions/626759/whats-the-difference-between-lists-and-tuples)
+```python
+# tuple (id, name)
+t = 201703123, "Some name"  # (201703123, "Some name")
+
+print(t)
+print(t[0])
+print(t[::-1])  # indexing and slicing works as in lists
+
+# empty the tuple
+emptyTuple = ()
+# notice the comma
+singleTuple = "one is the loneliest number :'C",
+
+# can't do this because, like strings, tuples are immutable
+# t[0] = 3
+# you can, however, manipulate the mutable contents of a tuple
+t[-1][0] = 42  # the last element's first element is now 42
+
+# tuple packing of heterogeneous values
+t = 1, 2, "something", "number 9", [0, 1, 2, 3]
+
+# tuple packing
+coordinates = 0, 1, -3
+# tuple unpacking - the number of variables must be the same on both sides
+x, y, z = coordinates
 ```
