@@ -1,4 +1,4 @@
-# Playground 01 - Variables
+# Playground 01 - Primitive Variables
 
 ## Numbers
 
