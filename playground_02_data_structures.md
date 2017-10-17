@@ -91,7 +91,7 @@ squares = [x**2 for x in range(50)]
 differentPairs = [[x, y] for x in [2, 3, 4] for y in [1, 2, 3] if x != y]
 ```
 
-## Tuple
+## Tuples
 Immutable container, used for structure - heterogeneous data
 
 [Lists VS Tuple](https://stackoverflow.com/questions/626759/whats-the-difference-between-lists-and-tuples)
