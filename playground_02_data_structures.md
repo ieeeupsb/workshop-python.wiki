@@ -134,6 +134,8 @@ x, y, z = coordinates
 # Sets
 The data type "set", which is a collection type, has been part of Python since version 2.4. A set contains an **unordered** collection of unique and immutable objects. The set data type is, as the name implies, a Python implementation of the sets as they are known from mathematics.
 
+See [here](http://www.linuxtopia.org/online_books/programming_books/python_programming/python_ch16s03.html) for set operations visually.
+
 <p align="center">
    <img src="https://www.python-course.eu/images/sets_with_notations.png" alt="Mathematical set example" width="auto" height="200px"/>
 </p>
@@ -157,5 +159,37 @@ print(uniqueChars & otherUniqueChars)
 print(uniqueChars | otherUniqueChars)
 #set symetric difference
 print(uniqueChars ^ otherUniqueChars)
+
+```
+
+#Dicts
+A dictionary is an associative array (also known as hashes). Any key of the dictionary is associated (or mapped) to a value. The values of a dictionary can be any Python data type. So dictionaries are **unordered **key-value-pairs.
+
+
+<p align="center">
+   <img src="http://netamooz.net/wp-content/uploads/2016/02/python-14-dictionary-type-1.png" alt="list indexing" width="auto" height="200px"/>
+</p>
+
+[Top](#)
+
+```python
+
+# keys must be unique and immutable
+httpResponseCodes = {404: "Not found", 403: "Forbidden", 200: "OK",
+                     201: "Created", 418: "I'm a teapot"}
+#equivalent to above
+httpResponseCodes = dict(404="Not found", 403="Forbidden",
+                    200="OK", 201="Created", 418="I'm a teapot")
+print(httpResponseCodes[418]) # "I'm a teapot"
+
+squareValues = {x: x**2 for x in range(101)} # {0: 0, 1: 1, ..., 100: 10000}
+
+
+print(list(httpResponseCodes.keys())) # [404, 403, 200, 201, 418]
+print(list(httpResponseCodes.items())) #[(404, 'Not found'), ..., (418, "I'm a teapot")]
+
+print("Available response codes: ")
+for key, value in httpResponseCodes.items():
+    print("{0} - {1}".format(key, value))
 
 ```
