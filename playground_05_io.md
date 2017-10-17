@@ -56,7 +56,8 @@ print(myList)
 
 ```python
 # available modes: r, w, r+, a, rb, wb, rb+, ab
-textFile = open("exampleFile.txt", "r")
+# "utf-8" is useful for portugues chars
+textFile = open("exampleFile.txt", "r", encoding="utf-8") 
 print(textFile.read())  # reads everythig
 textFile.seek(0)  # goes back to the file start
 print(textFile.read(15))  # "Hello, how are
