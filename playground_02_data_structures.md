@@ -6,6 +6,8 @@
 ## Lists
 Mutable container, should be used for homogeneous elements
 
+[Top](#)
+
 ```python
 
 aList = [0, 3.0, "totally a number", 1 + 2j, [1, 2]]
@@ -93,6 +95,8 @@ differentPairs = [[x, y] for x in [2, 3, 4] for y in [1, 2, 3] if x != y]
 
 ## Tuples
 Immutable container, used for structure - heterogeneous data
+
+[Top](#)
 
 [Lists VS Tuple](https://stackoverflow.com/questions/626759/whats-the-difference-between-lists-and-tuples)
 ```python
