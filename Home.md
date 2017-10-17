@@ -7,7 +7,7 @@
 # Playgrounds
 This is where you'll find **examples** to learn faster and to solve the exercises, they are a reference for the python language. The available playgrounds are:
  1. [Primitive Variables](https://github.com/ieeeupsb/workshop-python/wiki/playground_01_variables) - declare, use, convert variables: `int`, `float`, `str`
- 1. [Data Structure Variables](https://github.com/ieeeupsb/workshop-python/wiki/playground_02_data_structures) - `list`, `dict`, `tuple`, `set`
+ 1. [Data Structure Variables](https://github.com/ieeeupsb/workshop-python/wiki/playground_02_data_structures) - `list`, `tuple`, `set`, `dict`
  1. [Control Flow](https://github.com/ieeeupsb/workshop-python/wiki/playground_03_control_flow) - `if`, `for`, `while`
  1. [Functions](https://github.com/ieeeupsb/workshop-python/wiki/playground_04_functions) - functions, parameters, default values, named parameters
  1. [IO](https://github.com/ieeeupsb/workshop-python/wiki/playground_05_io) - input and ouput: console, files
