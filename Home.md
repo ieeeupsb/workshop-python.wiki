@@ -5,6 +5,8 @@
    <img src="http://up.ieee-pt.org/assets/images/ieee.png" alt="IEEE UP SB logo" width="auto" height="110px"/>
 </p>
 
+Start by :file_folder:[downloading this repository](https://github.com/ieeeupsb/workshop-python/archive/master.zip), if you want **just** the presentation go get it [here](https://github.com/ieeeupsb/workshop-python/blob/master/introPython3.pptx).
+
 # Playgrounds
 This is where you'll find **examples** to learn faster and to solve the exercises, they are a reference for the python language. The available playgrounds are:
  1. [Primitive Variables](https://github.com/ieeeupsb/workshop-python/wiki/playground_01_variables) - declare, use, convert variables: `int`, `float`, `str`
