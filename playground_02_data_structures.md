@@ -28,7 +28,7 @@ elementOfNestedList = aList[-1][0]  # same as nestedList[0]
 
 anotherList[0] = "zero"  # lists, contrary to strings, are mutable
 del anotherList[1:3]
-# print(anotherList)
+print(anotherList)
 
 evenNumberList = list(range(0, 201, 2))
 oddNumberList = list(range(201, 0, -2))[::-1]
@@ -63,7 +63,7 @@ removedList = theList.pop()
 print(theList)
 
 # returns and removes the object at index 3
-thirdElement = theList.pop(3)
+thirdElement = theList.pop(0)
 print(theList)
 
 # returns the number of elements in the list
@@ -96,7 +96,8 @@ print(theList)  # []
 # compreension Lists
 squares = [x**2 for x in range(50)]
 
-differentPairs = [[x, y] for x in [2, 3, 4] for y in [1, 2, 3] if x != y]
+megaComprehensionList = [[x, y] for x in [2, 3, 4] for y in [1, 2, 3] if x != y]
+
 ```
 
 ## Tuples
@@ -120,8 +121,12 @@ singleTuple = "one is the loneliest number :'C",
 
 # can't do this because, like strings, tuples are immutable
 # t[0] = 3
+
+singleTuple = [10, 20, 30],
+print(singleTuple)  # ([10, 20, 30],)
 # you can, however, manipulate the mutable contents of a tuple
-t[-1][0] = 42  # the last element's first element is now 42
+singleTuple[-1][0] = 42  # the last element's first element is now 42
+print(singleTuple)  # ([42, 20, 30],)
 
 # tuple packing of heterogeneous values
 t = 1, 2, "something", "number 9", [0, 1, 2, 3]
@@ -130,6 +135,7 @@ t = 1, 2, "something", "number 9", [0, 1, 2, 3]
 coordinates = 0, 1, -3
 # tuple unpacking - the number of variables must be the same on both sides
 x, y, z = coordinates
+
 ```
 
 # Sets
