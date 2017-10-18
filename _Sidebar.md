@@ -13,13 +13,13 @@
  1. [Classes](https://github.com/ieeeupsb/workshop-python/wiki/playground_06_classes)
 
 # Exercises
- 1. [Initiation 🌱](https://github.com/ieeeupsb/workshop-python/wiki/exercises#1-initiation-)
- 1. [Find The D (for dictionary) :trollface:](https://github.com/ieeeupsb/workshop-python/wiki/exercises#2-find-the-d-for-dictionary-trollface)
- 1. [The Matrices Begin 🔢](https://github.com/ieeeupsb/workshop-python/wiki/exercises#3-the-matrices-begin-)
- 1. [Follow the robots 🔍](https://github.com/ieeeupsb/workshop-python/wiki/exercises#4-follow-the-robots-)
- 1. [Literary Monster :books:](https://github.com/ieeeupsb/workshop-python/wiki/exercises#5-literary-monster-books)
- 1. [Do it with Class :tophat:](https://github.com/ieeeupsb/workshop-python/wiki/exercises#6-do-it-with-class-tophat)
- 1. [Open exercise :warning:](https://github.com/ieeeupsb/workshop-python/wiki/exercises#7-open-exercise-warning)
+ 1. [🌱 Initiation](https://github.com/ieeeupsb/workshop-python/wiki/exercises#1-initiation-)
+ 1. [:trollface: Find The D](https://github.com/ieeeupsb/workshop-python/wiki/exercises#2-find-the-d-for-dictionary-trollface)
+ 1. [🔢 The Matrices Begin](https://github.com/ieeeupsb/workshop-python/wiki/exercises#3-the-matrices-begin-)
+ 1. [🔍 Follow the robots](https://github.com/ieeeupsb/workshop-python/wiki/exercises#4-follow-the-robots-)
+ 1. [:books: Literary Monster](https://github.com/ieeeupsb/workshop-python/wiki/exercises#5-literary-monster-books)
+ 1. [:tophat: Do it with Class](https://github.com/ieeeupsb/workshop-python/wiki/exercises#6-do-it-with-class-tophat)
+ 1. [:warning: Open exercise](https://github.com/ieeeupsb/workshop-python/wiki/exercises#7-open-exercise-warning)
 
 # Brought to you by:
 
