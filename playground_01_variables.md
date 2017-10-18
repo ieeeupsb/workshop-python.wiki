@@ -8,6 +8,8 @@ Number data types store numeric values. They are immutable data types, means tha
 
 [Good reference](https://www.tutorialspoint.com/python/python_numbers.htm)
 
+[Math functions](https://docs.python.org/3/library/math.html)
+
 [Top](#)
 ```python
 
