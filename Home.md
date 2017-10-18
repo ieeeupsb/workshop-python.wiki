@@ -5,7 +5,7 @@
    <img src="http://up.ieee-pt.org/assets/images/ieee.png" alt="IEEE UP SB logo" width="auto" height="110px"/>
 </p>
 
-Start by [downloading this repository](https://github.com/ieeeupsb/workshop-python/archive/master.zip), if you want **just** the presentation download it [here](https://github.com/ieeeupsb/workshop-python/blob/master/introPython3.pptx).
+Start by downloading [the repository](https://github.com/ieeeupsb/workshop-python/archive/master.zip) or ,if you **just** want the presentation, download it [here](https://github.com/ieeeupsb/workshop-python/blob/master/introPython3.pptx).
 
 # Playgrounds
 This is where you'll find **examples** to learn faster and to solve the exercises, they are a reference for the python language. The available playgrounds are:
