@@ -36,8 +36,6 @@
    :octocat:<a href="https://github.com/msramalho" align="right">Miguel Sozinho Ramalho</a><br />
 </p>
 
-### If you like our work give us your :star:
-
 ---
 
 <p align="center">
