@@ -42,7 +42,7 @@ DOWN 3
 LEFT 3
 RIGHT 2
 ```
-Then, the output of the program should be: **`2`**
+Then, the output of the program should be: **`3`**
 
 ### 5. Literary Monster :books:
 
